@@ -1,8 +1,9 @@
+```markdown
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1B2A4A,100:00f7ff&height=200&section=header&text=Felix%20Godspower%20Oluwaferanmi&fontSize=32&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Professional&descSize=16&descAlignY=58&descColor=00f7ff&animation=fadeIn&font=Orbitron" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1B2A4A,100:00f7ff&height=200&section=header&text=DREADBYTE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%7C%20RED%20TEAM%20OPERATIONS&descSize=14&descAlignY=58&descColor=00f7ff&animation=fadeIn&font=Orbitron" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1200&color=00F7FF&center=true&vCenter=true&width=600&height=45&lines=I+break+things+to+understand+them.;Network+Security+%7C+Threat+Analysis;Kali+Linux+%7C+Python+%7C+Security+Tooling;ISC2+CC+%26+CompTIA+Security%2B+In+Progress;Building+defences+that+hold+under+pressure." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1200&color=00F7FF&center=true&vCenter=true&width=600&height=45&lines=I+break+things+to+understand+them.;Network+Security+%7C+Threat+Analysis;Kali+Linux+%7C+Python+%7C+Security+Tooling;Reconnaissance+%7C+Exploitation+%7C+Forensics;Building+defences+that+hold+under+pressure." alt="Typing SVG" />
 
 <br/>
 
@@ -10,11 +11,11 @@
   <img src="https://img.shields.io/badge/Gmail-gpee083%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://github.com/N0X_0xDEAD">
-  <img src="https://img.shields.io/badge/GitHub-TheboiGeepee-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/DREADBYTE">
+  <img src="https://img.shields.io/badge/GitHub-DREADBYTE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=TheboiGeepee&color=00f7ff&style=for-the-badge&label=Profile+Views"/>
+<img src="https://komarev.com/ghpvc/?username=DREADBYTE&color=00f7ff&style=for-the-badge&label=Profile+Views"/>
 
 </div>
 
@@ -22,16 +23,20 @@
 
 ## 🧍 About Me
 
-<img align="right" src="https://raw.githubusercontent.com/TheboiGeepee/TheboiGeepee/main/download__1_-removebg-preview.png" width="180" alt="Felix Godspower"/>
+<img align="right" src="https://raw.githubusercontent.com/DREADBYTE/DREADBYTE/main/download__1_-removebg-preview.png" width="180" alt="DREADBYTE"/>
 
-I don't just study cybersecurity — **I practise it.**
-From scanning networks with Nmap, analysing traffic with Wireshark, and testing web apps with Burp Suite, to building Python tools and version-controlling everything on GitHub — **every repo here is proof of work.**
+I don't just study cybersecurity. **I practise it.**
+
+From scanning networks with Nmap, analysing traffic with Wireshark, and testing web applications with Burp Suite, to building Python tools and investigating suspicious activity.
+
+**Every repository is proof of work.**
 
 ---
 
 ## ⚔️ Technical Skills
 
 ### 🔒 Cybersecurity
+
 ![Network Security](https://img.shields.io/badge/Network_Security-0d1117?style=for-the-badge&logo=springsecurity&logoColor=00f7ff)
 ![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability_Assessment-0d1117?style=for-the-badge&logo=dependabot&logoColor=00f7ff)
 ![Threat Analysis](https://img.shields.io/badge/Threat_Analysis-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00f7ff)
@@ -41,6 +46,7 @@ From scanning networks with Nmap, analysing traffic with Wireshark, and testing 
 ![XSS](https://img.shields.io/badge/XSS_Detection-0d1117?style=for-the-badge&logo=javascript&logoColor=00f7ff)
 
 ### 🛠️ Security Tools
+
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
@@ -48,6 +54,7 @@ From scanning networks with Nmap, analysing traffic with Wireshark, and testing 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 ### 💻 Programming & DevOps
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -56,6 +63,7 @@ From scanning networks with Nmap, analysing traffic with Wireshark, and testing 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### 🌐 Networking
+
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-005C84?style=for-the-badge)
 ![DNS](https://img.shields.io/badge/DNS-005C84?style=for-the-badge)
 ![VPN](https://img.shields.io/badge/VPN-005C84?style=for-the-badge&logo=wireguard&logoColor=white)
@@ -63,7 +71,7 @@ From scanning networks with Nmap, analysing traffic with Wireshark, and testing 
 ![Routing & Switching](https://img.shields.io/badge/Routing_%26_Switching-005C84?style=for-the-badge)
 
 ---
-
+```
 ## 🚀 Projects
 
 <table>
